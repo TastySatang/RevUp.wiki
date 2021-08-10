@@ -27,6 +27,17 @@ a clone of Meet-up but with focus on vehicles
 * Logged in users can edit and delete their comment on an event
 * All viewers can view other users' comments
 
+### 5. Calendar
+
+* Logged in users can view their calendar they have RSVPd to.
+* Calendars will be unique to every user
+
+### 6. Search
+
+* All viewers can search for events by location/title
+
 ## STRETCH GOALS
 
 ### User messaging
+
+### Categories
