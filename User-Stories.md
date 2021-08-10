@@ -23,10 +23,21 @@
 * As an authorized user, I want to be able to create new events
   * by clicking a button on a navbar.
     * It should redirect me to a form to create 
+    * On successful submit I want to be redirected to the events page
+    * On unsuccessful event create attempt, I Would like errors of the form to be listed to correct and the forms to be prepopulated with previous attempt
 
 ### Updating Event
+* As an authorized user, I want to be able to update events that belong to me
+  * By clicking an update button only shown to me on the event page
+    * It should redirect me to an update form prepopulated with the current values
+    * On successful submit I want to be redirected to the events page
+    * On unsuccessful event update attempt, I Would like errors of the form to be listed to correct and the forms to be prepopulated with previous attempt
 
 ### Deleting Event
+* As an authorized user, I want to be able to delete events that belong to me
+  * By clicking a delete button only shown to me on the event page
+    * On successful delete I want to be redirected 
+
 
 ### Reading Events
 
