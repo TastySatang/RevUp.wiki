@@ -4,7 +4,7 @@ Welcome to the Revup Wiki!
 
 A clone of meetup with focus on car events.
 
-## [MVPs](https://github.com/TastySatang/aprilMod6GroupProject/wiki/MVP-List)
+## [MVP List](https://github.com/TastySatang/aprilMod6GroupProject/wiki/MVP-List)
 
 Shows list of MVP features planned to be added to the project.
 
