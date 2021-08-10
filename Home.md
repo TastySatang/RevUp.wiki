@@ -1,6 +1,5 @@
-Welcome to the Revup Wiki!
-
 # Revup Python Project.
+Welcome to the Revup Wiki!
 
 A clone of meetup with focus on car events.
 
