@@ -6,15 +6,15 @@
 | email           | string     | not null     |
 | hashedPassword  | string     | not null     |
 | description     | string     | not null     |
-| vehicle         | string     | not null     |
-| vehicle_pic     | string     | not null     |
-| type_id         | integer    | not null, FK |
+| vehicle         | string     |              |
+| vehicle_pic     | string     |              |
+| type_id         | integer    |           FK |
 
 
 # events
 | Column Name |  Data Type |   Details     |
 |:-----------:|:----------:|:-------------:|
-| id          | integer    | not null , PK |
+| id          | integer    | not null, PK  |
 | name        | string     | not null      |
 | user_Id     | integer    | not null, FK  |
 | day         | date       | not null      |
@@ -29,16 +29,16 @@
 # RSVPs
 | Column Name |  Data Type |   Details     |
 |:-----------:|:----------:|:-------------:|
-| id          | integer    | not null , PK |
+| id          | integer    | not null, PK  |
 | event_Id    | integer    | not null, FK  |
-| user_Id     | integer    | not null ,FK  |
+| user_Id     | integer    | not null, FK  |
 
 # comments
 | Column Name  | Data Type  |    Details   |
 |:------------:|:----------:|:------------:|
 | id           |   integer  | not null, PK |
 | comment      |   string   |   not null   |
-| event_Id     |   integer  | not null ,FK |
+| event_Id     |   integer  | not null, FK |
 | user_Id      |   integer  | not null, FK |
 
 # Type
