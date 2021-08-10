@@ -77,3 +77,6 @@
 ### Deleting Comments
 * As an authorized user, I want to be able to delete my comments 
   * By clicking delete button next to my comment
+
+## Calendars
+* As a user, I would like to know the dates 
