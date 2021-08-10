@@ -36,12 +36,35 @@
 ### Deleting Event
 * As an authorized user, I want to be able to delete events that belong to me
   * By clicking a delete button only shown to me on the event page
-    * On successful delete I want to be redirected 
+    * On successful delete I want to be redirected to the home page
 
 
 ### Reading Events
+* As an unauthorized user or an authorized user I would like to view events on the home page
+* Once I click on an event I would like to be redirected to the single event page
 
 
 ## RSVP
+### Creating RSVP
+* As an authorized user I would like to be able to RSVP to an event
+  * By clicking a button on the single event page
+
+### Delete RSVP
+* As an authorized user, that has already reserved a spot, I would like to delete my RSVP
+  * By clicking a button on the single event page
+
+### Reading RSVP
+* As an authorized user, I would like to be able to view my RSVPs on my profile page
+* As an authorized or unauthorized user I would like to view all RSVPs on the single event page
 
 ## Comments
+### Creating Comments
+* As an authorized user I would like to add a comment on an event 
+  * By clicking an add comment button on the single listing page that would show a form
+  * On successful submit I want the comment to be added, and the form to disappear 
+  * On unsuccessful attempt, I Would like errors of the form to be listed to correct and the forms to be prepopulated with previous 
+
+### Updating Comments
+
+
+    
