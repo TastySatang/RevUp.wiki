@@ -61,10 +61,19 @@
 ### Creating Comments
 * As an authorized user I would like to add a comment on an event 
   * By clicking an add comment button on the single listing page that would show a form
-  * On successful submit I want the comment to be added, and the form to disappear 
-  * On unsuccessful attempt, I Would like errors of the form to be listed to correct and the forms to be prepopulated with previous 
+    * On successful submit I want the comment to be added, and the form to disappear 
+    * On unsuccessful attempt, I Would like errors of the form to be listed to correct the errors and forms to be prepopulated with previously attempted values
+
+### Viewing Comments
+* As a authorized/unauthorized user, I want to be able to view comments associated with a specific post.
+  * So I know what people are thinking about the event
 
 ### Updating Comments
-
-
+* As an authorized user I would like to edit a comment on an event
+  * By clicking on edit comment button next to my comment to show a update form
+    * On successful edit I want the comment to be edited, and the form to disappear
+    * On an unsuccessful attempt, I would like errors of the form to be listed to correct the errors and forms to be prepopulated with existing values
     
+### Deleting Comments
+* As an authorized user, I want to be able to delete my comments 
+  * By clicking delete button next to my comment
