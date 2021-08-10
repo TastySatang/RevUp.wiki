@@ -7,19 +7,19 @@ a clone of Meet-up but with focus on vehicles
 
 * Users can sign up, log in, and log out
 * Users can use the demo log to use the app
-* Users can't use certain features without logging in (Posting meetup, RSVP, Commenting)
+* Users can't use certain features without logging in (Posting events, RSVP, Commenting)
 
-### 2. Meetup events
+### 2. Events
 
-* Logged in users can post Meetups
-* Logged in users can edit and delete their own Meetups
-* All viewers can browse through Meetups
+* Logged in users can post Events
+* Logged in users can edit and delete their own Events
+* All viewers can browse through Events
 
 ### 3. RSVP
 
 * Logged in users can "attend" an event
 * Logged in users can edit their status regarding an event
-* All viewers can see who is attending a Meetup.
+* All viewers can see who is attending a events.
 
 ### 4. Comment Section
 
