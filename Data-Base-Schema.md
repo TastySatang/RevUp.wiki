@@ -5,59 +5,44 @@
 | username        | string     | not null     |
 | email           | string     | not null     |
 | hashedPassword  | string     | not null     |
-| hashedPassword  | string     | not null     |
-| hashedPassword  | string     | not null     |
-| hashedPassword  | string     | not null     |
-* username:Unique, email:unique 
+| description     | string     | not null     |
+| vehicle         | string     | not null     |
+| vehicle_pic     | string     | not null     |
+| type_id         | string     | not null     |
 
-# listings
+
+# events
 | Column Name |  Data Type |   Details     |
 |:-----------:|:----------:|:-------------:|
 | id          | integer    | not null , PK |
-| title       | string     | not null      |
-| userId      | integer    | not null, FK  |
-| typeId      | integer    | not null, FK  |
+| name        | string     | not null      |
+| user_Id     | integer    | not null, FK  |
+| day         | integer    | not null, FK  |
 | address     | string     | not null      |
 | city        | string     | not null      |
 | state       | string     | not null      |
-| country     | string     | not null      |
-| lat         | decimal    | not null      |
-| long        | decimal    | not null      |
-| price       | number     | not null      |
-* userId references Users, typeId references Types
+| image       | string     | not null      |
+| start       | decimal    | not null      |
+| end         | decimal    | not null      |
 
-# Bookings ( joins table )
+
+# RSVPs
 | Column Name |  Data Type |   Details     |
 |:-----------:|:----------:|:-------------:|
 | id          | integer    | not null , PK |
-| spotId      | integer    | not null, FK  |
-| userId      | integer    | not null ,FK  |
-| startDate   | date       | not null      |
-| endDate     | date       | not null      |
-* spotId references Spots, userId references Users
+| event_Id    | integer    | not null, FK  |
+| user_Id     | integer    | not null ,FK  |
 
-# Images
-| Column Name  |           Data Type           |    Details   |
-|:------------:|:-----------------------------:|:------------:|
-|  id          |            integer            | not null ,PK |
-|  spotId      |            integer            | not null, FK |
-|  imgSrc      |             text              |   not null   |
-* ownerCount default value is zero ( 0 ), genreId references Genres
-
-# Reviews ( joins table )
+# comments
 | Column Name  | Data Type  |    Details   |
 |:------------:|:----------:|:------------:|
-|   id         |   integer  | not null, PK |
-|   comment    |   string   |   not null   |
-|   rating     |   integer  |              |
-|   spotId     |   integer  | not null ,FK |
-|   userId     |   integer  | not null, FK |
-* spotId references Spots , userId references Users
-* rating: min = 0, max = 10
+| id           |   integer  | not null, PK |
+| comment      |   string   |   not null   |
+| event_Id     |   integer  | not null ,FK |
+| user_Id      |   integer  | not null, FK |
 
 # Type
 | Column Name  |  Data type  |    Details   |
 |:------------:|:-----------:|:------------:|
 |    id        |   integer   | not null, PK |
 |    type      |    string   |   not null   |
-* name is Unique
