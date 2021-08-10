@@ -8,7 +8,7 @@
 | description     | string     | not null     |
 | vehicle         | string     | not null     |
 | vehicle_pic     | string     | not null     |
-| type_id         | string     | not null     |
+| type_id         | integer    | not null, FK |
 
 
 # events
@@ -17,13 +17,13 @@
 | id          | integer    | not null , PK |
 | name        | string     | not null      |
 | user_Id     | integer    | not null, FK  |
-| day         | integer    | not null, FK  |
+| day         | date       | not null      |
 | address     | string     | not null      |
 | city        | string     | not null      |
 | state       | string     | not null      |
 | image       | string     | not null      |
-| start       | decimal    | not null      |
-| end         | decimal    | not null      |
+| start       | timestamp  | not null      |
+| end         | timestamp  | not null      |
 
 
 # RSVPs
