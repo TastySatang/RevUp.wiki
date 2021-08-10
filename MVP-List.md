@@ -1,38 +1,37 @@
 # Rev-up
 a clone of Meet-up but with focus on vehicles
 
-## Main Features
+## Base Features
 
-### 1. User Authentication
+### User Authentication
 
 * Users can sign up, log in, and log out
 * Users can use the demo log to use the app
 * Users can't use certain features without logging in (Posting events, RSVP, Commenting)
 
-### 2. Events
+## Main Features
+### 1. Events && RSVP
 
 * Logged in users can post Events
 * Logged in users can edit and delete their own Events
 * All viewers can browse through Events
 
-### 3. RSVP
-
 * Logged in users can "attend" an event
 * Logged in users can edit their status regarding an event
 * All viewers can see who is attending a events.
 
-### 4. Comment Section
+### 2. Comment Section
 
 * Logged in users can comment on an event
 * Logged in users can edit and delete their comment on an event
 * All viewers can view other users' comments
 
-### 5. Calendar
+### 3. Calendar
 
 * Logged in users can view their calendar they have RSVPd to.
 * Calendars will be unique to every user
 
-### 6. Search
+### 4. Search
 
 * All viewers can search for events by location/title
 
