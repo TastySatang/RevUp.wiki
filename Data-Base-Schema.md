@@ -51,13 +51,13 @@
 `event_Id` references `Events` Table
 `user_Id` references `Users` Table
 
-# CarType
+# CarTypes
 | Column Name  |  Data type  |    Details   |
 |:------------:|:-----------:|:------------:|
 |    id        |   integer   | not null, PK |
 |    type      |    string   |   not null   |
 
-# EventCategory
+# EventCategories
 | Column Name  |  Data type  |    Details   |
 |:------------:|:-----------:|:------------:|
 |    id        |   integer   | not null, PK |
