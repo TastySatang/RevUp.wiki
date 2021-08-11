@@ -1,7 +1,7 @@
 ## Users
 
 ### Sign up
-* As an unregistered user, I would like to be able to signup via the signup page
+* As an unregistered user, I would like to be able to signup via the signup page, I would also like a matching password field so I can type in my password twice and know it was correct
   * Once I successfully sign up, I would like to be redirected to the home page
   * An unsuccessful signup attempt, I Would like errors of the form to be listed to correct and the forms to be prepopulated with previous attempt
 
