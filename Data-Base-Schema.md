@@ -27,6 +27,8 @@
 | start       | timestamp  | not null      |
 | end         | timestamp  | not null      |
 
+* `userId` references `Users` Table
+* `category_id` references `EventCategories` Table
 
 # RSVPs
 | Column Name |  Data Type |   Details     |
@@ -35,6 +37,9 @@
 | event_Id    | integer    | not null, FK  |
 | user_Id     | integer    | not null, FK  |
 
+* `event_Id` refencers `Events` Table
+* `user_Id` references `Users` Table
+
 # Comments
 | Column Name  | Data Type  |    Details   |
 |:------------:|:----------:|:------------:|
@@ -42,6 +47,9 @@
 | comment      |   string   |   not null   |
 | event_Id     |   integer  | not null, FK |
 | user_Id      |   integer  | not null, FK |
+
+`event_Id` references `Events` Table
+`user_Id` references `Users` Table
 
 # CarType
 | Column Name  |  Data type  |    Details   |
