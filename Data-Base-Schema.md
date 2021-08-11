@@ -17,6 +17,7 @@
 | id          | integer    | not null, PK  |
 | name        | string     | not null      |
 | user_Id     | integer    | not null, FK  |
+| catagory_Id | integer    | not null, FK  |
 | day         | date       | not null      |
 | address     | string     | not null      |
 | city        | string     | not null      |
@@ -46,3 +47,9 @@
 |:------------:|:-----------:|:------------:|
 |    id        |   integer   | not null, PK |
 |    type      |    string   |   not null   |
+
+# Catagory
+| Column Name  |  Data type  |    Details   |
+|:------------:|:-----------:|:------------:|
+|    id        |   integer   | not null, PK |
+|    catagory  |    string   |   not null   |
