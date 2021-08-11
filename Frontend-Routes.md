@@ -45,6 +45,14 @@ This page displays all events, this page is where users can search for events, a
 * `POST /events`
 
 
+## `/event/new`
+
+This page displays a form to post a new event.
+
+* `GET /event/new`
+* `POST /event/new`
+
+
 
 ## `/event/:id`
 
