@@ -28,7 +28,7 @@
 | end         | timestamp  | not null      |
 
 * `userId` references `Users` Table
-* `category_id` references `EventCategories` Table
+* `category_id` references `Categories` Table
 
 # RSVPs
 | Column Name |  Data Type |   Details     |
@@ -57,7 +57,7 @@
 |    id        |   integer   | not null, PK |
 |    type      |    string   |   not null   |
 
-# EventCategories
+# Categories
 | Column Name  |  Data type  |    Details   |
 |:------------:|:-----------:|:------------:|
 |    id        |   integer   | not null, PK |
