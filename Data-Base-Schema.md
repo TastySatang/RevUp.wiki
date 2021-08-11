@@ -10,7 +10,7 @@
 | vehicle_pic     | string     |              |
 | type_id         | integer    |           FK |
 
-* `type_id` references `CarType` Table
+* `type_id` references `CarTypes` Table
 
 # Events
 | Column Name |  Data Type |   Details     |
