@@ -52,4 +52,4 @@
 | Column Name  |  Data type  |    Details   |
 |:------------:|:-----------:|:------------:|
 |    id        |   integer   | not null, PK |
-|    catagory  |    string   |   not null   |
+|    category  |    string   |   not null   |
