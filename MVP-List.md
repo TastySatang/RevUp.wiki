@@ -10,7 +10,7 @@ a clone of Meet-up but with focus on vehicles
 * Users can't use certain features without logging in (Posting events, RSVP, Commenting)
 
 ## Main Features
-### 1. Events && RSVP
+### 1. Events& RSVP
 
 * Logged in users can post Events
 * Logged in users can edit and delete their own Events
