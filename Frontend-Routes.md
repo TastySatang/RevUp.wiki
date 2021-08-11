@@ -24,9 +24,16 @@ This page displays a signup form.
 
 ## `/`
 
-This page displays the users calendar with their RSPVs, it also displays Events that are happening the soonest, and that have the most RSPVs. 
+This page displays a landing page with a welcome message, and a link to signup or login.
 
 * `GET /`
+
+
+## `/home`
+
+This page displays the users calendar with their RSPVs, it also displays Events that are happening the soonest, and that have the most RSPVs. 
+
+* `GET /home`
 
 
 
@@ -50,7 +57,7 @@ This page displays an individual Event with associated RSVPS and comments. Logge
 
 ## `/profile`
 
-this page displays a users picture, description, vehicle information. It also will display their calendar of RSVPed events, with a preview of each event on the calendar to the side, or a hover effect. Users can also update their profile here.
+this page displays a users username, picture, description, vehicle information. It also will display their calendar of RSVPed events, with a preview of each event on the calendar to the side, or a hover effect. Users can also update their profile here.
 
 * `GET /profile`
 * `PUT /profile`
