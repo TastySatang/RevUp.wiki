@@ -79,4 +79,15 @@
   * By clicking delete button next to my comment
 
 ## Calendars
-* As a user, I would like to know the dates 
+* As an authorized user, I would like to know the dates of my RSVPS
+  * I would the calendar to be on my profile page and the home page as an authorized user
+
+## Search
+* As an authorized/non-authorized user, I would like to be able to search for events
+  * by the title of event or category
+
+
+
+
+
+
