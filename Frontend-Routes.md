@@ -24,48 +24,34 @@ This page displays a signup form.
 
 ## `/`
 
-This page displaces the ten most recent reviews, and ten randomly selected albums. This page also displays a navigation bar with login/signup or logout buttons. Each album also is linked to their album page. 
+This page displays the users calendar with their RSPVs, it also displays Events that are happening the soonest, and that have the most RSPVs. 
 
 * `GET /`
 
 
 
-## `/albums`
+## `/events`
 
-This page displays all albums. a logged in user can select each album and go to its page, as well as a navigation bar with login/signup or logout buttons.
+This page displays all events, this page is where users can search for events, and filter them. Users can post new events on this route as well.
 
-* `GET /albums`
-
-
-
-## `/albums/:id`
-
-This page displays an individual Album with associated =reviews and saves, as well as a navigation bar with login/signup or logout buttons.  Logged in users can save the album and add it to their shelf.
-
-* `GET /albums/:id`
-* `POST /albums/:id/shelves/:id`
-* `DELETE /albums/:id/shelves/:id`
+* `GET /events`
+* `POST /events`
 
 
-## `/reviews/albums/:id`
 
-This page displays the reviews for an individual Album. This will also display a navigation bar with login/signup or logout buttons, as well as a button to go back to the album page. Logged in uses can add reviews as well as update or delete their own reviews.
+## `/event/:id`
 
-* `GET /reviews/albums/:id`
-* `POST /reviews/albums/:id`
-* `PUT /reviews/:id`
-* `DELETE /reviews/:id`
+This page displays an individual Event with associated RSVPS and comments. Logged in users can RSVP for the event and add it to their calendar. Owners of the event can update or delete the event from here.
 
-
-## `/shelves`
-
-this page displays all the shelves for a logged in user. As well as a navigation bar. The user can then click on the shelf to go to that shelves page.
-
-* `GET /shelves/users/:id`
+* `GET /event/:id`
+* `PUT /event/:id/`
+* `DELETE /event/:id/`
 
 
-## `/shelves/:id`
+## `/profile`
 
-this page displays one shelf for a logged in user. A user can delete and add to their shelf here. As well as a navigation bar.
+this page displays a users picture, description, vehicle information. It also will display their calendar of RSVPed events, with a preview of each event on the calendar to the side, or a hover effect. Users can also update their profile here.
 
-* `GET /shelves/:id`
+* `GET /profile`
+* `PUT /profile`
+
