@@ -37,6 +37,6 @@ a clone of Meet-up but with focus on vehicles
 
 ## STRETCH GOALS
 
-### User messaging
+### ```User messaging```
 
-### Categories
+### ```Categories```
