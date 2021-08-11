@@ -11,7 +11,7 @@
 | type_id         | integer    |           FK |
 
 
-# events
+# Events
 | Column Name |  Data Type |   Details     |
 |:-----------:|:----------:|:-------------:|
 | id          | integer    | not null, PK  |
@@ -34,7 +34,7 @@
 | event_Id    | integer    | not null, FK  |
 | user_Id     | integer    | not null, FK  |
 
-# comments
+# Comments
 | Column Name  | Data Type  |    Details   |
 |:------------:|:----------:|:------------:|
 | id           |   integer  | not null, PK |
@@ -42,13 +42,13 @@
 | event_Id     |   integer  | not null, FK |
 | user_Id      |   integer  | not null, FK |
 
-# Type
+# CarType
 | Column Name  |  Data type  |    Details   |
 |:------------:|:-----------:|:------------:|
 |    id        |   integer   | not null, PK |
 |    type      |    string   |   not null   |
 
-# Catagory
+# EventCatagory
 | Column Name  |  Data type  |    Details   |
 |:------------:|:-----------:|:------------:|
 |    id        |   integer   | not null, PK |
