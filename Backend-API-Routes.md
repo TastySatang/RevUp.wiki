@@ -2,22 +2,16 @@
 
 ## `/users/login`
 
-### Log in page
+This route takes login information and signs the user in
 
-This page displays a log in form
-
-* `GET /users/login`
 * `POST /users/login`
 
 
 
 ## `/users/signup`
 
-This page displays a signup form.
+This route takes the signup information and creates a new user and logs them in.
 
-### Sign up page
-
-* `GET /users/signup`
 * `POST /users/signup`
 
 
