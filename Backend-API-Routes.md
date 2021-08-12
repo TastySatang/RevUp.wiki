@@ -1,4 +1,4 @@
-# User-facing routes
+# API routes
 
 ## `/session/login`
 
