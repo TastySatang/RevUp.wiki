@@ -1,1 +1,6 @@
 * Example Redux State
+
+`
+session: 
+
+`
