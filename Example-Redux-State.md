@@ -2,6 +2,31 @@
 
 ```javascript
 {
+   session: {
+      user: {
+         id: 1,
+         username: 'Demo'
+         description: 'demo'
+         email: 'mr.fastcar@gmail.com'
+         vehicle_pic: 'img.url'
+         vehicle: '1998 honda civic'
+         vehicle_type: 'hatch back'
+      },
+      RSVPs: [
+         {
+            user_id: 2,
+            event_id: 4
+         },
+         {
+            user_id: 2,
+            event_id: 6
+         },
+         {
+            user_id: 2,
+            event_id: 17
+         },
+      ]
+   },
    users: {
       1: {
          id: 1,
@@ -81,12 +106,7 @@
          todolist_id: 2
       },
    },
-   session: {
-      user: {
-         id: 1,
-         name: 'Demo'
-      }
-   },
+
    errors: [
          "Unauthorized",
          "Incorrect username/password combination",
