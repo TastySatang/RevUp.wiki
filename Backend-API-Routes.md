@@ -51,12 +51,12 @@ This route returns events based on a search, and or a filter. Users can post new
 
 
 
-## `/event/:id`
+## `/api/event/:id`
 
 This route returns an individual Event with associated RSVPS and comments. 
 
-* `GET /event/:id`
-* `PUT /event/:id/`
-* `DELETE /event/:id/`
+* `GET /api/event/:id`
+* `PUT /api/event/:id/`
+* `DELETE /api/event/:id/`
 
 
