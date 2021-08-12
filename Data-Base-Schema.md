@@ -30,7 +30,7 @@
 * `userId` references `Users` Table
 * `category_id` references `Categories` Table
 
-# RSVPs
+# RSVPs (Join Table)
 | Column Name |  Data Type |   Details     |
 |:-----------:|:----------:|:-------------:|
 | id          | integer    | not null, PK  |
