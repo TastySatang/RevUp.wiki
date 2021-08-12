@@ -5,12 +5,12 @@
    session: {
       user: {
          id: 1,
-         username: 'Demo'
-         description: 'demo'
-         email: 'mr.fastcar@gmail.com'
-         vehicle_pic: 'img.url'
-         vehicle: '1998 honda civic'
-         vehicle_type: 'hatch back'
+         username: 'Demo',
+         description: 'demo',
+         email: 'mr.fastcar@gmail.com',
+         vehicle_pic: 'img.url',
+         vehicle: '1998 honda civic',
+         vehicle_type: 'hatch back',
       },
       RSVPs: [
          {
