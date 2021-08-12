@@ -48,13 +48,13 @@
          todo_item_ids: [5, 6, 7, 8]
       },
    },
-   todos: {
+   events: {
       1: {
          id: 1,
          title: "Kitchen counters",
          description: "disinfect and rinse",
-         complete: false,
-         todolist_id: 1
+         image: 'url',
+         day: 10/08/2026
       },
       2: {
          id: 2,
