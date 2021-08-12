@@ -1,66 +1,62 @@
 # User-facing routes
 
-## `/users/login`
+## `/session/login`
 
 This route takes login information and signs the user in
 
-* `POST /users/login`
+* `POST /session/login`
 
 
 
-## `/users/signup`
+## `/session/logout`
+
+This route will log out the user
+
+* `POST /session/logout`
+
+
+
+## `/session/signup`
 
 This route takes the signup information and creates a new user and logs them in.
 
-* `POST /users/signup`
+* `POST /session/signup`
 
 
 
-## `/`
+## `/api/rsvp`
 
-This page displays a landing page with a welcome message, and a link to signup or login.
+This route returns the users RSPVs, as well as creates RSPVs and deletes them
 
-* `GET /`
-
-
-## `/home`
-
-This page displays the users calendar with their RSPVs, it also displays Events that are happening the soonest, and that have the most RSPVs. 
-
-* `GET /home`
+* `GET /api/rsvp`
+* `POST /api/rsvp/:id`
+* `DELETE /api/rsvp/:id`
 
 
 
-## `/events`
+## `/api/events/home`
 
-This page displays all events, this page is where users can search for events, and filter them. Users can post new events on this route as well.
+This return Events that are happening the soonest, and that have the most RSPVs. 
 
-* `GET /events`
-* `POST /events`
+* `GET /api/events/home`
 
 
-## `/event/new`
 
-This page displays a form to post a new event.
+## `/api/events`
 
-* `GET /event/new`
-* `POST /event/new`
+This route returns events based on a search, and or a filter. Users can post new events or delete them on this route as well.
+
+* `GET /api/events`
+* `POST /api/events`
 
 
 
 ## `/event/:id`
 
-This page displays an individual Event with associated RSVPS and comments. Logged in users can RSVP for the event and add it to their calendar. Owners of the event can update or delete the event from here.
+This route returns an individual Event with associated RSVPS and comments. 
 
 * `GET /event/:id`
 * `PUT /event/:id/`
 * `DELETE /event/:id/`
 
-
-## `/profile`
-
-this page displays a users username, picture, description, vehicle information. It also will display their calendar of RSVPed events, with a preview of each event on the calendar to the side, or a hover effect. Users can also update their profile here.
-
-* `GET /profile`
-* `PUT /profile`
 
