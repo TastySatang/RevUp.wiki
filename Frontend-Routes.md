@@ -1,23 +1,23 @@
 # User-facing routes
 
-## `/users/login`
+## `/login`
 
 ### Log in page
 
 This page displays a log in form
 
-* `GET /users/login`
+* `GET /login`
 
 
 
 
-## `/users/signup`
+## `/signup`
 
 This page displays a signup form.
 
 ### Sign up page
 
-* `GET /users/signup`
+* `GET /signup`
 
 
 
