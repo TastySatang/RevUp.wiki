@@ -62,7 +62,7 @@ This page displays an individual Event with associated RSVPS and comments. Logge
 
 
 
-## `/profile`
+## `/profile/:id`
 
 this page displays a users username, picture, description, vehicle information. It also will display their calendar of RSVPed events, with a preview of each event on the calendar to the side, or a hover effect. Users can also update their profile here.
 
