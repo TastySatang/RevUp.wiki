@@ -36,7 +36,6 @@
 | id          | integer    | not null, PK  |
 | event_Id    | integer    | not null, FK  |
 | user_Id     | integer    | not null, FK  |
-| username    | string     | not null      |
 
 * `event_Id` refencers `Events` Table
 * `user_Id` references `Users` Table
