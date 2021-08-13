@@ -1,26 +1,19 @@
 # API routes
 
-## `/session/login`
+## `/api/session`
 
-This route takes login information and signs the user in
+This route takes login information and signs the user in and logs them out
 
-* `POST /session/login`
-
-
-
-## `/session/logout`
-
-This route will log out the user
-
-* `POST /session/logout`
+* `GET /api/session`
+* `POST /api/session`
+* `DELETE /api/session`
 
 
-
-## `/session/signup`
+## `/api/users`
 
 This route takes the signup information and creates a new user and logs them in.
 
-* `POST /session/signup`
+* `POST /api/users`
 
 
 
