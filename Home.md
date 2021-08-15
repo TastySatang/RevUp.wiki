@@ -22,3 +22,7 @@ API routes that return JSON. Used by frontend routes for accessing the database 
 ## [Frontend Routes](https://github.com/TastySatang/aprilMod6GroupProject/wiki/Frontend-Routes)
 
 Routes that return HTML page that the users can interact with
+
+## [Example Redux State](https://github.com/TastySatang/aprilMod6GroupProject/wiki/Example-Redux-State)
+
+Basic structure Redux store states
