@@ -1,5 +1,3 @@
-* Example Redux State
-
 ```javascript
 {
    session: {
