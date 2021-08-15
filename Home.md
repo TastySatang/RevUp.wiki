@@ -14,3 +14,11 @@ List of user stories for each feature and their respective acceptance criteria.
 ## [Database Schema](https://github.com/TastySatang/aprilMod6GroupProject/wiki/Data-Base-Schema)
 
 Schema of the PostgresQL database
+
+## [API Documentation](https://github.com/TastySatang/aprilMod6GroupProject/wiki/Backend-API-Routes)
+
+API routes that return JSON. Used by frontend routes for accessing the database from the backend
+
+## [Frontend Routes](https://github.com/TastySatang/aprilMod6GroupProject/wiki/Frontend-Routes)
+
+Routes that return HTML page that the users can interact with
