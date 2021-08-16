@@ -52,7 +52,7 @@
 `event_Id` references `Events` Table
 `user_Id` references `Users` Table
 
-# CarTypes
+# Types
 | Column Name  |  Data type  |    Details   |
 |:------------:|:-----------:|:------------:|
 |    id        |   integer   | not null, PK |
