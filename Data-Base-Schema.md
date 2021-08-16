@@ -2,7 +2,7 @@
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
-| username        | string     | not null     |
+| username        | string     | not null, U  |
 | email           | string     | not null     |
 | hashedPassword  | string     | not null     |
 | description     | string     | not null     |
@@ -11,6 +11,7 @@
 | type_id         | integer    |           FK |
 
 * `type_id` references `CarTypes` Table
+* U is unique
 
 # Events
 | Column Name |  Data Type |   Details     |
