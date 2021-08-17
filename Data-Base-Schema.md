@@ -10,7 +10,7 @@
 | vehicle_pic     | string     |              |
 | type_id         | integer    |           FK |
 
-* `type_id` references `CarTypes` Table
+* `type_id` references `Types` Table
 * U is unique
 
 # Events
