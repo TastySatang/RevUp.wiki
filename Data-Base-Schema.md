@@ -51,15 +51,3 @@
 
 `event_Id` references `Events` Table
 `user_Id` references `Users` Table
-
-# Types
-| Column Name  |  Data type  |    Details   |
-|:------------:|:-----------:|:------------:|
-|    id        |   integer   | not null, PK |
-|    type      |    string   |   not null   |
-
-# Categories
-| Column Name  |  Data type  |    Details   |
-|:------------:|:-----------:|:------------:|
-|    id        |   integer   | not null, PK |
-|    category  |    string   |   not null   |
