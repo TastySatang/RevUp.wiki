@@ -1,7 +1,7 @@
 # Revup Python Project.
 Welcome to the Revup Wiki!
 
-A clone of meetup with focus on car events.
+A clone of meetup with focus on car/motorcycle events.
 
 ## [MVP List](https://github.com/TastySatang/aprilMod6GroupProject/wiki/MVP-List)
 
